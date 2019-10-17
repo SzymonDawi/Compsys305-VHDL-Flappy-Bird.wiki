@@ -24,11 +24,4 @@ The Player interacts with the game though the different interfaces. These interf
 
 ●	**VGA display:** Updates every clock cycle to display changes in the game.
 
-## How to play
- 
-The player controls the bird’s jump with the left mouse button. The main goal is to get as many points as possible before dying. To achieve this, the player must have energy in order to jump through the gaps of the pipes. The player must decide whether to risk going for the pickup, in which they might position themselves poorly and not be able to go though the next gap, or miss the pickup and risk running out of energy. This choice becomes much harder as the game speeds up and the player may not have time to think about it. 
-
-When the game ends, the player is shown their score for that run and can click the left mouse button to restart. There are four different speeds that the game runs at, the first change in speed is after the player reaches a score of 6, the next on is at a score of 20 and the last speed change is at a score of 30.
-
-
 
