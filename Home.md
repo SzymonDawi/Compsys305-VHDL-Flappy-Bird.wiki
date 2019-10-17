@@ -1,6 +1,6 @@
 ## About this project
 
-This was an assignment for Compsys305, we were tasked with recreating flappy bird using VHDL. 
+This was an assignment for Compsys305, we were tasked with recreating flappy bird using VHDL. We needed to write VGA and PS2 mouse drivers and game logic in VHDL.
 
 ### Links
 
