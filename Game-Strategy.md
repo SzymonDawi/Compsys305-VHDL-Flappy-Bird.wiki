@@ -16,7 +16,7 @@ The Player interacts with the game though the different interfaces. These interf
 
 ●	**Mouse:** The main player’s main controller. Both the left and right mouse buttons are used to select options while in any menu state. While in the game, the left mouse button is used by the player to make the bird jump while the right mouse button pauses the game.
 
-●	**DIP switch: ** When on, sets the game to tutorial mode. When off, sets the game to normal mode.
+●	**DIP switch:** When on, sets the game to tutorial mode. When off, sets the game to normal mode.
 
 ●	**Push button:** Resets the high score.
 
