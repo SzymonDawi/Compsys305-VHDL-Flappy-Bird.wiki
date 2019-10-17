@@ -18,3 +18,9 @@
 **VGA sync[2]:** Aligns and assigns the correct pixels and colours to the monitor for each frame.
 
 **PLL:** Divides the 50MHz clock signal into the required 25.2MHz required by the monitor.
+
+## FSM
+
+![305FSM](https://user-images.githubusercontent.com/20148199/66972614-9dfe8b00-f0f1-11e9-8c47-f4e6d531d04f.png)
+
+The FSM has four states; 00,01,10,11. These represent the menu, game, dead, and paused state. This implementation of the FSM is used to track what the game behaviour should be. It selects what text overlay appears on the display, and when to allow the player to control the bird. The FSM is also responsible for setting the reset signal. For the code to function properly it needs to be informed on which state it is in. 
